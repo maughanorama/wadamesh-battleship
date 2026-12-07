@@ -103,19 +103,7 @@ wadamesh-battleship/
 └── LICENSE           # GNU GPL v3.0
 ```
 
----
 
-## Submitting to the Official WADAMESH App Store
-
-1. Fork [`ALLFATHER-BV/wadamesh`](https://github.com/ALLFATHER-BV/wadamesh).
-2. Copy `battleship.lua` and `battleship.json` to `deploy/apps/battleship/1.0/`.
-3. Add the entry to `deploy/apps/apps.json` and open a pull request:
-
-```json
-{"id":"battleship","name":"Battleship","ver":"1.0","desc":"Turn-based naval combat over MeshCore DMs with SHA-256 fair-play checks, plus AI and pass-and-play.","icon":"game"}
-```
-
----
 
 ## License
 
